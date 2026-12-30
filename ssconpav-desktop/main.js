@@ -3,7 +3,7 @@ const path = require('path');
 const fs = require('fs');
 const https = require('https');
 
-const CANAL = 'https://ssconpavbkp-boop.github.io/ssconpav-software/';
+const CANAL = 'https://jevempreendimentos.github.io/ssconpav-software/';
 const PROGRAMA_VERSAO = require('./package.json').version;
 
 const pastaDados = () => app.getPath('userData');
