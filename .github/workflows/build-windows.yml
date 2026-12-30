@@ -67,7 +67,7 @@ jobs:
           import json
           v = json.load(open('versao-sistema.json'))
           v['exeVersion'] = "${{ steps.ver.outputs.sistema }}"
-          v['exeUrl'] = "https://ssconpavbkp-boop.github.io/ssconpav-software/SSCONPAV-Setup.exe"
+          v['exeUrl'] = "https://jevempreendimentos.github.io/ssconpav-software/SSCONPAV-Setup.exe"
           json.dump(v, open('versao-sistema.json','w'), indent=2, ensure_ascii=False)
           PY
           }
